@@ -11,7 +11,7 @@ This wiki explains the architecture of the `mcp-server-for-db`, a lightweight se
 graph TD
     subgraph Client Side
         A[LLM / MCP Client]
-        A -->|JSON-RPC Tool Call<br/>(e.g., execute_query)| B[MCP Server]
+        A -->|JSON-RPC Tool Call (e.g. execute_query)| B[MCP Server]
     end
 
     subgraph Server Side

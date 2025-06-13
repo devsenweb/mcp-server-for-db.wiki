@@ -1,5 +1,5 @@
 
-# 🌐 Welcome to `mcp-server-for-db`
+# 🌐 MCP Server for Databases
 
 `mcp-server-for-db` is a lightweight, plug-and-play server that allows **LLMs and agents** to interact with SQL databases using the **Model Context Protocol (MCP)**.  
 It exposes **tools**, **resources**, and **prompts** over standard transports like SSE, WebSocket, or stdio—making it perfect for AI-native infrastructure.

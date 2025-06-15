@@ -2,7 +2,7 @@
 # 🌐 MCP Server for Databases
 
 `mcp-server-for-db` is a lightweight, plug-and-play server that allows **LLMs and agents** to interact with SQL databases using the **Model Context Protocol (MCP)**.  
-It exposes **tools**, **resources**, and **prompts** over standard transports like SSE, WebSocket, or stdio—making it perfect for AI-native infrastructure.
+It exposes **tools**, **resources**, and **prompts** over standard transports like HTTP, SSE, WebSocket, or stdio—making it perfect for AI-native infrastructure.
 
 ---
 
@@ -72,8 +72,8 @@ python create_database.py
 ### ▶️ Running the Server
 
 ```bash
-# SSE transport
-python -m mcp_server.server --transport sse --port 8080
+# http transport
+python -m mcp_server.server --transport http --port 8080
 
 # WebSocket transport
 python -m mcp_server.server --transport ws --port 8080
@@ -128,8 +128,8 @@ print(response)
 {
   "mcpServers": {
     "database-query": {
-      "url": "http://localhost:8000/sse",
-      "transport": "sse"
+      "url": "http://localhost:8000/mcp",
+      "transport": "http"
     }
   }
 }
@@ -143,7 +143,7 @@ Same config applies. Tools auto-discovered.
 
 ```bash
 npm install -g @modelcontextprotocol/inspector
-mcp-inspector --transport sse --url http://localhost:8000/sse
+mcp-inspector --transport http --url http://localhost:8000/mcp
 # Open http://localhost:3000
 ```
 

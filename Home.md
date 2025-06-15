@@ -120,9 +120,9 @@ print(response)
 
 ## 🧑‍💻 IDE Integration
 
-### VSCode / Cursor IDE
+### Cursor IDE
 
-`.vscode/settings.json`
+`.cursor/mcp.json`
 
 ```json
 {
